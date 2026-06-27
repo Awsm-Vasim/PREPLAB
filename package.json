@@ -1,0 +1,16 @@
+{
+  "name": "preplab",
+  "version": "1.0.0",
+  "description": "Research & Analysis tool",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for vanilla HTML project'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
